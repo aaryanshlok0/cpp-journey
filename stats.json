@@ -5,7 +5,7 @@
     "rank": "newbie",
     "maxRank": "newbie",
     "contests": 3,
-    "solved": 23,
+    "solved": 28,
     "ratingHistory": [
         {
             "contest": "Codeforces Round 1122 (Div. 3)",
@@ -47,6 +47,46 @@
         }
     ],
     "submissions": [
+        {
+            "date": 1795839322,
+            "verdict": "OK"
+        },
+        {
+            "date": 1795838466,
+            "verdict": "OK"
+        },
+        {
+            "date": 1795837416,
+            "verdict": "OK"
+        },
+        {
+            "date": 1795837361,
+            "verdict": "WRONG_ANSWER"
+        },
+        {
+            "date": 1795836528,
+            "verdict": "OK"
+        },
+        {
+            "date": 1795836359,
+            "verdict": "WRONG_ANSWER"
+        },
+        {
+            "date": 1795835464,
+            "verdict": "WRONG_ANSWER"
+        },
+        {
+            "date": 1795835223,
+            "verdict": "WRONG_ANSWER"
+        },
+        {
+            "date": 1795834998,
+            "verdict": "WRONG_ANSWER"
+        },
+        {
+            "date": 1795794442,
+            "verdict": "OK"
+        },
         {
             "date": 1794494749,
             "verdict": "OK"
@@ -256,5 +296,5 @@
             "verdict": "OK"
         }
     ],
-    "updated": "27 Nov 2026 \u2022 12:42"
+    "updated": "28 Nov 2026 \u2022 11:58"
 }
