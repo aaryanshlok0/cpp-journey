@@ -1,11 +1,11 @@
 {
     "handle": "aaryanshlok",
-    "rating": 772,
-    "maxRating": 772,
+    "rating": 831,
+    "maxRating": 831,
     "rank": "newbie",
     "maxRank": "newbie",
-    "contests": 3,
-    "solved": 36,
+    "contests": 4,
+    "solved": 37,
     "ratingHistory": [
         {
             "contest": "Codeforces Round 1122 (Div. 3)",
@@ -24,6 +24,12 @@
             "rating": 772,
             "change": 149,
             "date": 1794502200
+        },
+        {
+            "contest": "Codeforces Round 1140 (Div. 3)",
+            "rating": 831,
+            "change": 59,
+            "date": 1797008400
         }
     ],
     "recentContests": [
@@ -44,9 +50,23 @@
             "oldRating": 623,
             "newRating": 772,
             "change": 149
+        },
+        {
+            "name": "Codeforces Round 1140 (Div. 3)",
+            "oldRating": 772,
+            "newRating": 831,
+            "change": 59
         }
     ],
     "submissions": [
+        {
+            "date": 1797063966,
+            "verdict": "OK"
+        },
+        {
+            "date": 1797063592,
+            "verdict": "WRONG_ANSWER"
+        },
         {
             "date": 1797003545,
             "verdict": "TIME_LIMIT_EXCEEDED"
@@ -376,5 +396,5 @@
             "verdict": "OK"
         }
     ],
-    "updated": "11 Dec 2026 \u2022 19:48"
+    "updated": "12 Dec 2026 \u2022 18:30"
 }

@@ -24,11 +24,11 @@ The statistics above are automatically generated from my competitive programming
 
 <!-- CF_STATS_START -->
 
-- **Current Rating:** 772
-- **Maximum Rating:** 772
+- **Current Rating:** 831
+- **Maximum Rating:** 831
 - **Rank:** newbie
-- **Contests:** 3
-- **Rating History:** 📈 3 contests
+- **Contests:** 4
+- **Rating History:** 📈 4 contests
 
 <!-- CF_STATS_END -->
 ### 🟩 Problem Solving
