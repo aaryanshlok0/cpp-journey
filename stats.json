@@ -5,7 +5,7 @@
     "rank": "newbie",
     "maxRank": "newbie",
     "contests": 4,
-    "solved": 37,
+    "solved": 38,
     "ratingHistory": [
         {
             "contest": "Codeforces Round 1122 (Div. 3)",
@@ -59,6 +59,14 @@
         }
     ],
     "submissions": [
+        {
+            "date": 1797135221,
+            "verdict": "OK"
+        },
+        {
+            "date": 1797135167,
+            "verdict": "WRONG_ANSWER"
+        },
         {
             "date": 1797063966,
             "verdict": "OK"
@@ -396,5 +404,5 @@
             "verdict": "OK"
         }
     ],
-    "updated": "12 Dec 2026 \u2022 18:30"
+    "updated": "13 Dec 2026 \u2022 17:58"
 }
